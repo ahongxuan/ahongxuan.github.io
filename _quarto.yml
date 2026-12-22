@@ -1,9 +1,13 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - assets/portfolio/**
+    - assets/HongxuanResume.pdf
 
 website:
   title: "Hongxuan An"
+  site-url: https://ahongxuan.github.io
   favicon: /assets/favicon-32x32.png
   navbar:
     right:
@@ -15,11 +19,11 @@ website:
         text: Projects
     tools:
       - icon: github
-      - herf: https://github.com/ahongxuan
+        href: https://github.com/ahongxuan
   
   page-footer: 
     background: light
-    left: Copyright 2025, Hongxuan An
+    left: Copyright 2026, Hongxuan An
     right: with {{< fa heart title="a heart" >}}
 
 format:

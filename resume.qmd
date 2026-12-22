@@ -1,104 +1,84 @@
 ---
-title: "CV"
-css: styles.css
+title: "Resume"
+description: "Experience, education, and skills of Hongxuan Olivia An, a data analyst in Novi, Michigan."
+navbar: false
+sidebar: false
+page-footer: false
+page-layout: custom
+comments: false
+format:
+  html:
+    minimal: true
+    theme: none
+    toc: false
+    title-block-style: none
+    template: _templates/portfolio.html
 ---
 
-# Contact Information
-
-- **Name:** Hongxuan An
-- **Email:** aanaa at umich.edu
-- **Phone:** 540-nine nine eight-0396
-- **Address:** Ann Arbor, MI, 48105
-
-------
-
-<a href="assets/HongxuanResume.pdf" class="btn btn-primary" download="HongxuanResume.pdf">Download Resume</a>
-  
-
-
-# 🎓Education
-
-
-### University of Michigan - Ann Arbor | Ann Arbor, MI
-MS, Applied Statistics *08/2023 - 05/2025 (expected)*  
-
-### Virginia Tech | Blacksburg, VA
-Double Major: BS Mathematics / BS Computer Modeling Data Analysis	*08/2019 - 05/2023*
-Double Minor: BS Statistics / BE Computer Science 	*11/2021 - 05/2023*
-
-##### Honor:
-- Dean’s List: Spring 2023, Fall 2022, Spring 2022, Fall 2021, Spring 2021
-- T.W. Hatcher Mathematical Scholarship: 2022-2023
-
-
-
-# Work Experience
-
-### Data Science Intern | Penske Logstics
-
-**Reading, PA** | *May 2024 – July 2024*
-
-- articipated in designed and deploying the key components of customer analytics platform supported with big data (1MM+ transaction records) in SAS and Python by combing RFM analysis with K-mean clustering and ML-based churn prediction to fulfill business requirements of model centralization and improve accuracy of personalized marketing strategies (20% higher retention rate).
-- Validated platform enhancements and data ingestions weekly, collaborating with senior analysts to compile performance reports.
-- Teamed with senior scientists to automate a data monitoring process in Python for Penske data warehouse and develop a web-based visualization tool for business teams to identify and override/correct +15 types of data anomalies including inconsistent data types, outliers, improper data proxy usage, and feeding issues of upstream data sources.
-- Provided strategic deliveries and remediation plans for self-identified data issues or ad hoc business requirements.
-- Maintained the memory allocation for all Spark jobs and coordinated across end users for production releases; monitored the cluster/queue usage and run log of daily batches.
-
-
-### Research Assistant | Virginia Tech 
-Does Plant Dance: AI-enabled Monitoring and Detection of Plant Dancing     
-Undergraduate Researcher to Dr. Bingyu Zhao & Dr. Xinwei Deng, Virginia Tech 
-**Blacksburg, VA** | *June 2022 - May 2023*
-
-- Collaborated with an interdisciplinary research team from the Statistics Dept. and School of Plant and Environmental Sciences to develop AI-driven monitoring techniques for detecting subtle plant phenotype changes under stress conditions.
-- Implemented advanced data wrangling techniques in R (e.g., dplyr, ggplot2) to clean, process, and visualize plant health data across 100+ Excel datasets, ensuring accurate representation of monitoring proxies.
-- Developed and trained standalone ARIMA models for individual plants in treatment and control groups, applying F-tests on model parameters to identify statistically significant movement discrepancies. Results contributed to understanding plant stress responses.
-- Implemented and evaluated anomaly detection algorithms (moving average, Z-score, classification models) on multivariate time series data from six plant batches, improving detection of stimulus-driven movements and refining plant stress monitoring techniques.
-
-
-### Teaching Assistant | Virginia Tech
-**Blacksburg, VA** | *Jan 2023 - May 2023*
-
-- Led weekly discussion sessions and recitations, guiding students through ordinary differential equations, stochastic modeling, and numerical methods, while developing supplementary materials, including practice problems and coding exercises in Python, to reinforce key concepts.
-- Graded assignments and exams, providing detailed feedback to enhance students’ understanding of numerical linear algebra, eigenvalue problems, and parameter estimation, while holding regular office hours to offer one-on-one support.
-
-
-# Projects
-
-### Petals to the Metal – Flower Classification | Kaggle Competition
-- Implemented a CNN-based flower classification system in Python using TensorFlow by building an efficient TFRecord data pipeline to handle a 5GB+ image dataset, achieving a 91% accuracy (top 10 on Leaderboard).
-- Leveraged pretrained CNNs (ResNet50, EfficientNetB0) and optimized model performance through data augmentation and a combination of GridSearch, Hyperband, and manual tuning, boosting F1-score by 10% and reducing GPU inference time by 25%.
-- Authored clear documentation and maintained robust version control using Git and GitHub, ensuring team collaboration and reproducibility across development and competition submissions.
-
-### Customer Segmentation Based on E-commerce Data | University of Michigan- Ann Arbor
-- Built a scalable ETL pipeline using Spark and Hadoop to ingest, process, and transform over 10M+ records from five data sources (transaction, payment, location, etc.) for 146k customers, reducing pipeline run time by 50% through optimized Python-based
-processing with enhanced tree-structured data outputs given business request.
-- Conducted customer segmentation using PCA for dimensionality reduction, followed by K-means and DBSCAN clustering; generated 9 behavioral profiles with clear consumption behavior patterns and identified high-value users (top 5% contributed 60% of GMV).
-- Delivered interactive BI dashboards in Tableau to support real-time updates of segmentation results and customer behavior tracking, enabling data-driven targeted marketing strategies.
-
-### Supervised Churn Prediction | Penske Logistics
-- Developed and deployed churn prediction model utilizing supervised learning algorithms (Logistic Regression, Random Forests, and XGBoost) with approved model performance of 0.92 AUC-ROC score and reducing false positives by 18.6%.
-- Reduced dimensionality from 155 candidate variables using a two-step approach: applied SAS VARCLUS to group in 10+ clusters resulting in 35 variables; further refined by logistic regression model to select the most predictive 8 variables for final model training.
-  
-### Intelligent Course Assignment System – Capstone Project Allocation Engine | Virginia Tech
-- Designed and implemented an intelligent allocation system based on simulated annealing in Python to dynamically match 200+ students with 30+ projects by analyzing interest survey data and quantifying project requirements.
-- Reverse-engineered faculty heuristics into 8 quantifiable constraints (e.g., interest alignment, skill complementarity, workload balance), enabling globally optimized assignment via temperature-controlled search (T_0 = 1000 → T_{min} = 1).
-- Authored a 12-page technical white paper and created an animated visualization to communicate algorithm principles to non-technical stakeholders; delivered 5 milestone presentations to faculty panels, contributing to the platform’s adoption as the department’s standard allocation tool, used by 600+ students over 3 consecutive semesters.
-
-
-
-# Skills
-
-- Data Science: SQL, PySpark, Hadoop, AWS, Machine Learning (Random Forest, CNNs, SVM, Logistic Regression, KNN), Statistical Analytics (A/B testing, exploratory data analysis, time series, causal inference), ETL, Dashboard (Quarto/Power BI), NLP (NLTK), Excel
-- Programming Technologies: Python (TensorFlow, Keras, Scikit-learn, Pytorch，Pandas, XGBoost, numpy, statsmodels, Matplotlib), JAVA, C++, R, Lunix, HTML/CSS
-- Statistical Tools: SAS (Certified Specialist), Rstudio
-- Language: English (fluent), Mandarin (native)
-- Interests: Baking, Making Coffee, Road trip, Movies, Explore something new.
-
-------
-
-# Certifications:
-- Base Programming Using SAS 9.4
-- Tableau A-Z: Hands-On Tableau Training for Data Science
-- Advanced SQL: MySQL for Ecommerce &Web Analytics
-
+```{=html}
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Hongxuan An, home">Hongxuan An</a>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html#work">The work</a>
+      <a href="index.html#about">The person</a>
+      <a class="pill pill-light" href="index.html#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+<main id="main">
+  <section class="resume-intro section-wrap" id="resume-top" aria-labelledby="resume-title">
+    <div class="section-label"><span>HONGXUAN OLIVIA AN</span><span>NOVI, MICHIGAN</span></div>
+    <h1 id="resume-title">A head for data.<br><em>A curious mind.</em></h1>
+    <p>Data analyst with experience in predictive modeling, machine learning, ETL, data reconciliation, and turning complex datasets into practical decision support.</p>
+    <a class="pill pill-light" href="assets/HongxuanResume.pdf" download="Hongxuan-An-Resume.pdf">Download resume <span aria-hidden="true">↓</span></a>
+  </section>
+  <section class="experience section-wrap resume-detail" aria-labelledby="career-title">
+    <div class="section-label"><span>01 / EXPERIENCE</span><a href="index.html#work">EXPLORE MY PROJECTS ↗</a></div>
+    <h2 id="career-title">Putting curiosity<br><em>to work.</em></h2>
+    <article class="resume-role">
+      <div class="resume-role-heading"><div><h3>Data Analyst</h3><p>A123 Systems LLC · Novi, Michigan</p></div><span>AUGUST 2025 — PRESENT</span></div>
+      <p>Supporting automotive and battery validation programs through analytics, quality monitoring, and cross-functional collaboration.</p>
+      <ul>
+        <li>Developed an AI-assisted time-series analytics tool processing more than 800 million sensor data points across over 100 variables for visualization, anomaly investigation, and root cause analysis.</li>
+        <li>Developed ETL pipelines processing more than 2.9 million high-frequency sensor records daily, using SQL to integrate and reconcile datasets and identify data inconsistencies.</li>
+        <li>Designed interactive Tableau dashboards for product performance, quality KPIs, and defect trends; worked with engineering teams to investigate failures and validate corrective actions.</li>
+        <li>Coordinated validation execution, issue resolution, requirements traceability, and audit preparation across engineering, quality assurance, and risk teams.</li>
+      </ul>
+    </article>
+    <article class="resume-role">
+      <div class="resume-role-heading"><div><h3>Data Scientist Intern</h3><p>Penske Truck Leasing Co. · Reading, Pennsylvania</p></div><span>MAY 2024 — JULY 2024</span></div>
+      <p>Built predictive models and customer analytics to support retention and sales strategies.</p>
+      <ul>
+        <li>Developed churn prediction models using more than 10 years of transactional, customer behavioral, and fleet utilization data.</li>
+        <li>Benchmarked Logistic Regression, Random Forest, and XGBoost, achieving ROC-AUC of up to 0.92; used decile analysis to assess risk ranking and predictive stability.</li>
+        <li>Applied Python and SAS for feature engineering and statistical feature selection, narrowing more than 100 candidate variables to 9–12 key predictors.</li>
+        <li>Developed RFM segmentation for more than 30,000 customers and Tableau dashboards that communicated customer risk, behavioral drivers, and segment characteristics.</li>
+      </ul>
+    </article>
+  </section>
+  <section class="resume-education section-wrap" aria-labelledby="education-title">
+    <div class="section-label"><span>02 / EDUCATION</span><span>A FOUNDATION IN STATISTICS</span></div>
+    <h2 id="education-title">Always<br><em>learning.</em></h2>
+    <div class="resume-school"><span>2023 — 2025</span><div><h3>University of Michigan — Ann Arbor</h3><p>M.S. in Applied Statistics</p></div></div>
+    <div class="resume-school"><span>2019 — 2023</span><div><h3>Virginia Tech</h3><p>B.S. Mathematics and B.S. Computational Modeling &amp; Data Analytics · Double major</p></div></div>
+  </section>
+  <section class="resume-skills section-wrap" aria-labelledby="skills-title">
+    <div class="section-label"><span>03 / SKILLS</span><span>TOOLS FOR THE JOB</span></div>
+    <h2 id="skills-title">Working<br><em>with data.</em></h2>
+    <dl class="skills-list">
+      <div><dt>Languages</dt><dd>SQL, Python, Pandas, PySpark, Scala, R, SAS (Certified), Jinja</dd></div>
+      <div><dt>Engineering &amp; ETL</dt><dd>dbt, Airflow, Spark, Databricks, AWS S3, EC2, Glue, Athena, Redshift</dd></div>
+      <div><dt>Databases &amp; AI tools</dt><dd>Snowflake, MySQL, Oracle, MongoDB, Hadoop, GitHub Copilot, Claude Code</dd></div>
+      <div><dt>Visualization</dt><dd>Tableau, Power BI, Excel</dd></div>
+      <div><dt>Statistical analytics</dt><dd>Statistical modeling, A/B testing, machine learning, tree-based ensembles, logistic regression</dd></div>
+    </dl>
+  </section>
+<section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="section-label"><span>SAY HELLO</span><span>NOVI, MICHIGAN</span></div>
+      <h2 id="contact-title">Good things start<br>with a <em>hello.</em></h2>
+      <div class="contact-details"><a class="contact-email" href="mailto:annanhongxuan@gmail.com">annanhongxuan@gmail.com <span aria-hidden="true">↗</span></a><a href="tel:+13139441419">+1 (313) 944-1419</a></div>
+      <div class="contact-links"><a href="https://www.linkedin.com/in/hongxuan-an-377914196/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ahongxuan" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/HongxuanResume.pdf" target="_blank" rel="noopener">Resume ↗</a></div>
+      <footer><span>© <span id="year">2026</span> HONGXUAN AN</span><span>DATA. DISCOVERY. A LITTLE ADVENTURE.</span><a href="#resume-top">BACK TO TOP ↑</a></footer>
+    </section>
+</main>
+```

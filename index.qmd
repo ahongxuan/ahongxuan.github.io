@@ -1,47 +1,106 @@
 ---
-title: "Hongxuan An"
-format: html
-# subtitle:
-image: assets/prof_pic.jpg
-
-about:
-    template: trestles
-    image-shape: round
-    
-    links:
-        - icon: linkedin
-          text: LinkedIn
-          url: https://www.linkedin.com/in/hongxuan-an-377914196/
-        - icon: github
-          text: Github
-          url: https://github.com/ahongxuan
-        # - icon: instagram
-        #   text: Instagram
-        #   url: https://www.instagram.com/petepritch/
-        - text: "{{< fa envelope >}} Email"
-          url: aanaa@umich.edu
-        
-
-
+title: "Data & a curious mind"
+description: "Hongxuan Olivia An — data analyst, applied statistics graduate, climber, and scuba diver based in Novi, Michigan."
+navbar: false
+sidebar: false
+page-footer: false
+page-layout: custom
 comments: false
+format:
+  html:
+    minimal: true
+    theme: none
+    toc: false
+    title-block-style: none
+    template: _templates/portfolio.html
 ---
 
-## Bio
-Hi, welcome to my Website! I’m a second year Masters of Applied Statistics student at the [University of Michigan - Ann Arbor](https://umich.edu/). I completed my undergraduate studies at [Virginia Tech](https://www.vt.edu/), where I double-majored in Mathematics and Computer Modeling & Data Analysis, along with minors in Statistics and Computer Science. I have a strong background in data science, machine learning, and statistical analytics, with hands-on experience in big data technologies, predictive modeling, and data engineering.
+```{=html}
+<a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Hongxuan An, home">Hongxuan An</a>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#work">The work</a>
+      <a href="#about">The person</a>
+      <a class="pill pill-light" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-I’m passionate about leveraging data to drive business decisions, improve operational efficiency, and solve real-world problems. I am currently looking for opportunities in data science, machine learning, and analytics where I can apply my skills and continue growing in a dynamic, data-driven environment.
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <h1 id="hero-name">Hongxuan An</h1>
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <p>Data analyst.<br> Pattern finder.<br> <em>Always curious.</em></p>
+      </div>
+      <img class="hero-portrait" src="assets/portfolio/hero-collage-olive.png" width="1254" height="1254" alt="Hongxuan with a paper collage of university books and a graduation cap, a laptop with charts, climbing rope and a carabiner, and scuba diving gear.">
+      <div class="hero-side">
+        <span class="location"><span class="dot"></span> NOVI, MICHIGAN</span>
+        <p>A head for numbers.<br>A heart for adventure.</p>
+        <a class="text-link" href="assets/HongxuanResume.pdf" target="_blank" rel="noopener">Meet my professional side <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="hero-scroll" href="#about"><span aria-hidden="true">↓</span> THERE’S MORE TO THE STORY</a>
+    </section>
 
+    <div class="ticker" aria-label="Statistics, curiosity, climbing, scuba diving, data, discovery">
+      <div class="ticker-track" aria-hidden="true"><span>STATISTICS</span><i>✳</i><span>CURIOSITY</span><i>✳</i><span>CLIMBING</span><i>✳</i><span>SCUBA DIVING</span><i>✳</i><span>DATA</span><i>✳</i><span>DISCOVERY</span><i>✳</i><span>STATISTICS</span><i>✳</i><span>CURIOSITY</span><i>✳</i><span>CLIMBING</span><i>✳</i><span>SCUBA DIVING</span><i>✳</i><span>DATA</span><i>✳</i><span>DISCOVERY</span><i>✳</i></div>
+    </div>
 
+    <section class="about section-wrap" id="about" aria-labelledby="about-title">
+      <div class="section-label"><span>01 / THE PERSON</span><span>A FEW THINGS ON MY MIND</span></div>
+      <div class="about-intro">
+        <h2 id="about-title">Following patterns.<br><em>Finding perspective.</em></h2>
+        <p>I’m Hongxuan Olivia An, a data analyst based in Michigan. I turn complex datasets into clearer decisions. Away from the screen, you’ll find me on a climbing wall or exploring a world below the surface.</p>
+      </div>
+      <div class="interest-layout">
+        <div class="interest-tabs" role="tablist" aria-label="Explore my interests" aria-orientation="vertical">
+          <button id="tab-university" class="interest-tab" role="tab" aria-selected="true" aria-controls="interest-panel" data-interest="university"><span>01</span>University<span aria-hidden="true">↗</span></button>
+          <button id="tab-career" class="interest-tab" role="tab" aria-selected="false" aria-controls="interest-panel" tabindex="-1" data-interest="career"><span>02</span>Career<span aria-hidden="true">↗</span></button>
+          <button id="tab-climbing" class="interest-tab" role="tab" aria-selected="false" aria-controls="interest-panel" tabindex="-1" data-interest="climbing"><span>03</span>Climbing<span aria-hidden="true">↗</span></button>
+          <button id="tab-diving" class="interest-tab" role="tab" aria-selected="false" aria-controls="interest-panel" tabindex="-1" data-interest="diving"><span>04</span>Scuba diving<span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="interest-panel" id="interest-panel" role="tabpanel" aria-labelledby="tab-university" tabindex="0">
+          <div class="interest-symbol" aria-hidden="true">∑</div>
+          <p class="eyebrow" id="interest-kicker">A FOUNDATION FOR CURIOSITY</p>
+          <h3 id="interest-title">Always learning.</h3>
+          <p id="interest-text">I earned my M.S. in Applied Statistics at the University of Michigan and a double major in Mathematics and Computational Modeling & Data Analytics at Virginia Tech.</p>
+          <span class="interest-footnote" id="interest-note">UNIVERSITY OF MICHIGAN ’25 · VIRGINIA TECH ’23</span>
+        </div>
+      </div>
+    </section>
 
+    <section class="work section-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-label"><span>02 / THE WORK</span><a href="https://github.com/ahongxuan" target="_blank" rel="noopener">MORE ON GITHUB ↗</a></div>
+      <div class="section-heading"><h2 id="work-title">Making data<br><em>mean something.</em></h2><p>From the first raw record<br>to a decision someone can use.</p></div>
+      <div class="project-grid">
+        <a class="project project-dbt" href="https://github.com/ahongxuan/jaffle-shop-dbt" target="_blank" rel="noopener">
+          <div class="project-visual" aria-hidden="true"><div class="data-node">customers</div><div class="data-lines">↘<br>→<br>↗</div><div class="data-model">dbt<span>raw → ready</span></div><div class="data-result">a clearer<br>picture.</div><span class="project-open">↗</span></div>
+          <div class="project-meta"><span>ANALYTICS ENGINEERING</span><span>01</span></div>
+          <h3>Jaffle Shop</h3><p>Building reusable customer and order models with SQL, dbt, data tests, and source freshness checks.</p>
+          <div class="tags"><span>SQL</span><span>dbt</span><span>Data quality</span></div>
+        </a>
+        <a class="project project-customers" href="projects/E-commerce%20Customer%20Segmentation/" target="_blank" rel="noopener">
+          <div class="project-visual" aria-hidden="true"><div class="cluster cluster-a"><i></i><i></i><i></i><i></i><i></i></div><div class="cluster cluster-b"><i></i><i></i><i></i><i></i><i></i></div><div class="cluster cluster-c"><i></i><i></i><i></i><i></i><i></i></div><div class="cluster-caption">Patterns behind<br>the purchase.</div><span class="project-open">↗</span></div>
+          <div class="project-meta"><span>CUSTOMER ANALYTICS</span><span>02</span></div>
+          <h3>Customer Segmentation</h3><p>Exploring e-commerce behavior to understand customer groups and the patterns that connect them.</p>
+          <div class="tags"><span>Python</span><span>Statistics</span><span>Clustering</span></div>
+        </a>
+      </div>
+    </section>
 
-<!-- ClustrMaps Embed -->
-### 
+    <section class="experience section-wrap" aria-labelledby="experience-title">
+      <div class="section-label"><span>03 / EXPERIENCE</span><a href="assets/HongxuanResume.pdf" target="_blank" rel="noopener">READ MY RESUME ↗</a></div>
+      <h2 id="experience-title">Where I’ve put<br><em>curiosity to work.</em></h2>
+      <div class="experience-row"><span class="experience-date">2025 — PRESENT</span><div><h3>Data Analyst</h3><span>A123 Systems · Novi, Michigan</span><p>Time-series analytics, sensor-data pipelines, quality dashboards, and cross-functional decision support.</p></div><span class="experience-number">01</span></div>
+      <div class="experience-row"><span class="experience-date">SUMMER 2024</span><div><h3>Data Scientist Intern</h3><span>Penske Truck Leasing · Reading, Pennsylvania</span><p>Customer churn modeling, segmentation, and translating statistical findings into business insights.</p></div><span class="experience-number">02</span></div>
+    </section>
 
-
-<div id="clustrmaps-container" style="text-align: center; width: 300px;">
-  <script
-    type="text/javascript"
-    id="clustrmaps"
-    src="//clustrmaps.com/map_v2.js?d=AoA1ui_Loppsv4pbS9fAnTluMfExpf1xBQH3LccezVU&cl=ffffff&w=a">
-  </script>
-</div>
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="section-label"><span>04 / SAY HELLO</span><span>NOVI, MICHIGAN</span></div>
+      <h2 id="contact-title">Good things start<br>with a <em>hello.</em></h2>
+      <div class="contact-details"><a class="contact-email" href="mailto:annanhongxuan@gmail.com">annanhongxuan@gmail.com <span aria-hidden="true">↗</span></a><a href="tel:+13139441419">+1 (313) 944-1419</a></div>
+      <div class="contact-links"><a href="https://www.linkedin.com/in/hongxuan-an-377914196/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ahongxuan" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/HongxuanResume.pdf" target="_blank" rel="noopener">Resume ↗</a></div>
+      <footer><span>© <span id="year">2026</span> HONGXUAN AN</span><span>DATA. DISCOVERY. A LITTLE ADVENTURE.</span><a href="#top">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+```

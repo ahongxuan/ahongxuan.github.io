@@ -5,7 +5,7 @@ Personal portfolio published at [ahongxuan.github.io](https://ahongxuan.github.i
 ## Editing
 
 - `index.qmd`: homepage content, including the portrait, interests, projects, experience, and contact details.
-- `resume.qmd`: current web resume; `assets/HongxuanResume.pdf` is the downloadable resume.
+- `resume.qmd`: current web resume; `assets/Hongxuan-An-Resume-AE.pdf` is the downloadable resume. The previous `assets/HongxuanResume.pdf` URL also serves the current version for existing links.
 - `_templates/portfolio.html`: shared minimal HTML template for the homepage and resume.
 - `assets/portfolio/styles.css`: olive/pink styling and responsive layout.
 - `assets/portfolio/script.js`: keyboard-accessible interest tabs.

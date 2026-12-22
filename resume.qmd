@@ -29,20 +29,22 @@ format:
   <section class="resume-intro section-wrap" id="resume-top" aria-labelledby="resume-title">
     <div class="section-label"><span>HONGXUAN OLIVIA AN</span><span>NOVI, MICHIGAN</span></div>
     <h1 id="resume-title">A head for data.<br><em>A curious mind.</em></h1>
-    <p>Data analyst with experience in predictive modeling, machine learning, ETL, data reconciliation, and turning complex datasets into practical decision support.</p>
-    <a class="pill pill-light" href="assets/HongxuanResume.pdf" download="Hongxuan-An-Resume.pdf">Download resume <span aria-hidden="true">↓</span></a>
+    <p>Data analytics professional with an M.S. in Applied Statistics and experience in SQL, Python, ETL, and data quality assurance. I build reliable datasets for downstream analytics and collaborate across teams to investigate and resolve data issues.</p>
+    <a class="pill pill-light" href="assets/Hongxuan-An-Resume-AE.pdf" download="Hongxuan-An-Resume.pdf">Download resume <span aria-hidden="true">↓</span></a>
   </section>
   <section class="experience section-wrap resume-detail" aria-labelledby="career-title">
     <div class="section-label"><span>01 / EXPERIENCE</span><a href="index.html#work">EXPLORE MY PROJECTS ↗</a></div>
     <h2 id="career-title">Putting curiosity<br><em>to work.</em></h2>
     <article class="resume-role">
-      <div class="resume-role-heading"><div><h3>Data Analyst</h3><p>A123 Systems LLC · Novi, Michigan</p></div><span>AUGUST 2025 — PRESENT</span></div>
-      <p>Supporting automotive and battery validation programs through analytics, quality monitoring, and cross-functional collaboration.</p>
+      <div class="resume-role-heading"><div><h3>Validation Data Analyst</h3><p>A123 Systems LLC · Novi, Michigan</p></div><span>AUGUST 2025 — PRESENT</span></div>
+      <p>Supporting automotive and battery validation programs with reliable data pipelines, sensor-level data quality assurance, and cross-functional issue resolution.</p>
       <ul>
-        <li>Developed an AI-assisted time-series analytics tool processing more than 800 million sensor data points across over 100 variables for visualization, anomaly investigation, and root cause analysis.</li>
-        <li>Developed ETL pipelines processing more than 2.9 million high-frequency sensor records daily, using SQL to integrate and reconcile datasets and identify data inconsistencies.</li>
-        <li>Designed interactive Tableau dashboards for product performance, quality KPIs, and defect trends; worked with engineering teams to investigate failures and validate corrective actions.</li>
-        <li>Coordinated validation execution, issue resolution, requirements traceability, and audit preparation across engineering, quality assurance, and risk teams.</li>
+        <li>Developed ETL pipelines processing more than 2.9 million high-frequency sensor records daily; used SQL to integrate and reconcile multi-source datasets, detect duplicates and inconsistencies, and prepare reliable data for downstream analytics.</li>
+        <li>Performed sensor-level quality checks on timestamps, expected signal ranges, missing values, and duplicate records; investigated anomalies and inconsistent results before reporting.</li>
+        <li>Developed an AI-assisted time-series analytics tool processing more than 800 million sensor data points across over 100 variables for interactive visualization, anomaly investigation, and root cause analysis.</li>
+        <li>Designed Tableau dashboards for product performance, quality KPIs, and defect trends; worked with engineering teams to identify root causes and validate corrective actions through regression testing.</li>
+        <li>Queried and cross-validated data across multiple sources to identify validation issues, reconcile requirement-to-test-case mismatches, and support risk-based execution planning.</li>
+        <li>Maintained requirements traceability and audit documentation, collaborating with engineering, quality assurance, and risk teams to resolve issues.</li>
       </ul>
     </article>
     <article class="resume-role">
@@ -67,7 +69,7 @@ format:
     <h2 id="skills-title">Working<br><em>with data.</em></h2>
     <dl class="skills-list">
             <div><dt>Languages</dt><dd>SQL, Python (Pandas, PySpark), Scala, R, SAS (Certified), Jinja</dd></div>
-            <div><dt>Data Engineering &amp; ETL</dt><dd>dbt (Macros, dbt_utils), Airflow, Spark, Databricks, AWS (S3, EC2, Glue, Athena, Redshift)</dd></div>
+            <div><dt>Data Engineering &amp; ETL</dt><dd>dbt (Macros, dbt_utils), PostgreSQL, Airflow, Spark, Databricks, AWS (S3, Athena, Redshift)</dd></div>
             <div><dt>Databases, Storage &amp; AI Tools</dt><dd>Snowflake, MySQL, Oracle, MongoDB, Hadoop (Kudu, Impala), GitHub Copilot, Claude Code</dd></div>
             <div><dt>Visualization</dt><dd>Tableau, Power BI, Excel (Advanced Macros, VLOOKUP)</dd></div>
             <div><dt>Statistical Analytics</dt><dd>Statistical Modeling, A/B testing, Machine Learning (Tree-based Ensembles, Logistic Regression)</dd></div>
@@ -77,7 +79,7 @@ format:
       <div class="section-label"><span>SAY HELLO</span><span>NOVI, MICHIGAN</span></div>
       <h2 id="contact-title">Good things start<br>with a <em>hello.</em></h2>
       <div class="contact-details"><a class="contact-email" href="mailto:annanhongxuan@gmail.com">annanhongxuan@gmail.com <span aria-hidden="true">↗</span></a><a href="tel:+13139441419">+1 (313) 944-1419</a></div>
-      <div class="contact-links"><a href="https://www.linkedin.com/in/hongxuan-an-377914196/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ahongxuan" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/HongxuanResume.pdf" target="_blank" rel="noopener">Resume ↗</a></div>
+      <div class="contact-links"><a href="https://www.linkedin.com/in/hongxuan-an-377914196/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ahongxuan" target="_blank" rel="noopener">GitHub ↗</a><a href="assets/Hongxuan-An-Resume-AE.pdf" target="_blank" rel="noopener">Resume ↗</a></div>
       <footer><span>© <span id="year">2026</span> HONGXUAN AN</span><span>DATA. DISCOVERY. A LITTLE ADVENTURE.</span><a href="#resume-top">BACK TO TOP ↑</a></footer>
     </section>
 </main>

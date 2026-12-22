@@ -4,6 +4,7 @@ project:
   resources:
     - assets/portfolio/**
     - assets/HongxuanResume.pdf
+    - assets/Hongxuan-An-Resume-AE.pdf
 
 website:
   title: "Hongxuan An"

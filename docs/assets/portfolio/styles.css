@@ -23,3 +23,14 @@
 .skills-list{margin:0}.skills-list>div{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:22px 0;border-top:1px solid var(--line)}
 .skills-list dt{font-size:15px;font-weight:700}.skills-list dd{margin:0;font-size:15px;line-height:1.7}
 @media(max-width:650px){.resume-intro h1{font-size:48px;letter-spacing:-2.5px}.resume-intro>p{font-size:15px}.resume-role-heading{flex-direction:column;gap:12px}.resume-role-heading h3{font-size:25px}.resume-role>p,.resume-role li{font-size:14px}.resume-school{grid-template-columns:1fr;gap:15px}.resume-school h3{font-size:23px}.skills-list>div{grid-template-columns:1fr;gap:10px}.skills-list dd{font-size:14px}}
+
+/* Complete resume skills, shown when the Skills tab is selected. */
+.interest-skills[hidden]{display:none}
+.interest-skills{margin:22px 0 0;position:relative}
+.interest-skills>div{border-top:1px solid var(--line);padding:14px 0}
+.interest-skills dt{font-size:12px;font-weight:700;line-height:1.5;margin-bottom:6px}
+.interest-skills dd{font-size:13px;line-height:1.75;margin:0;overflow-wrap:anywhere}
+.interest-panel.is-skills{justify-content:flex-start}
+.interest-panel.is-skills .eyebrow{margin-top:16px}
+.interest-panel.is-skills .interest-symbol{font-size:100px;top:0}
+.interest-panel.is-skills .interest-footnote{margin-top:14px}

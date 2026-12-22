@@ -66,11 +66,11 @@ format:
     <div class="section-label"><span>03 / SKILLS</span><span>TOOLS FOR THE JOB</span></div>
     <h2 id="skills-title">Working<br><em>with data.</em></h2>
     <dl class="skills-list">
-      <div><dt>Languages</dt><dd>SQL, Python, Pandas, PySpark, Scala, R, SAS (Certified), Jinja</dd></div>
-      <div><dt>Engineering &amp; ETL</dt><dd>dbt, Airflow, Spark, Databricks, AWS S3, EC2, Glue, Athena, Redshift</dd></div>
-      <div><dt>Databases &amp; AI tools</dt><dd>Snowflake, MySQL, Oracle, MongoDB, Hadoop, GitHub Copilot, Claude Code</dd></div>
-      <div><dt>Visualization</dt><dd>Tableau, Power BI, Excel</dd></div>
-      <div><dt>Statistical analytics</dt><dd>Statistical modeling, A/B testing, machine learning, tree-based ensembles, logistic regression</dd></div>
+            <div><dt>Languages</dt><dd>SQL, Python (Pandas, PySpark), Scala, R, SAS (Certified), Jinja</dd></div>
+            <div><dt>Data Engineering &amp; ETL</dt><dd>dbt (Macros, dbt_utils), Airflow, Spark, Databricks, AWS (S3, EC2, Glue, Athena, Redshift)</dd></div>
+            <div><dt>Databases, Storage &amp; AI Tools</dt><dd>Snowflake, MySQL, Oracle, MongoDB, Hadoop (Kudu, Impala), GitHub Copilot, Claude Code</dd></div>
+            <div><dt>Visualization</dt><dd>Tableau, Power BI, Excel (Advanced Macros, VLOOKUP)</dd></div>
+            <div><dt>Statistical Analytics</dt><dd>Statistical Modeling, A/B testing, Machine Learning (Tree-based Ensembles, Logistic Regression)</dd></div>
     </dl>
   </section>
 <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">

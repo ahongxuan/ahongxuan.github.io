@@ -1,11 +1,13 @@
 const interests = {
   university: { symbol: '∑', kicker: 'A FOUNDATION FOR CURIOSITY', title: 'Always learning.', text: 'I earned my M.S. in Applied Statistics at the University of Michigan and a double major in Mathematics and Computational Modeling & Data Analytics at Virginia Tech.', note: 'UNIVERSITY OF MICHIGAN ’25 · VIRGINIA TECH ’23', color: '#e9e7db' },
-  career: { symbol: '{ }', kicker: 'FROM COMPLEXITY TO CLARITY', title: 'A head for data.', text: 'At A123 Systems, I work with sensor data, SQL and Python pipelines, time-series analysis, and Tableau dashboards. I like connecting the technical details to the decisions people need to make.', note: 'DATA ANALYST · A123 SYSTEMS · 2025–PRESENT', color: '#efd3d9' },
+  career: { symbol: '{ }', kicker: 'FROM COMPLEXITY TO CLARITY', title: 'A head for data.', text: 'I use data to understand problems, find root causes, and turn insights into practical solutions. As a Data Analyst at A123 Systems, I apply analytics to improve product quality and support better decisions. Previously, as a Data Scientist Intern at Penske Truck Leasing, I worked on customer churn prediction and segmentation to help teams understand and retain their customers.', note: 'DATA ANALYST · A123 SYSTEMS / DATA SCIENTIST INTERN · PENSKE', color: '#efd3d9' },
+  skills: { symbol: '✳', kicker: 'TOOLS I WORK WITH', title: 'Skills & tools.', text: 'My toolkit for analyzing data, building reliable pipelines, and turning findings into decisions.', note: 'LANGUAGES · ENGINEERING · VISUALIZATION · STATISTICS', color: '#e4e2ce', showSkills: true },
   climbing: { symbol: '↗', kicker: 'A DIFFERENT KIND OF PROBLEM SOLVING', title: 'One move at a time.', text: 'Climbing is another way I enjoy exploring a problem: looking closely, trying a different approach, and finding a route forward.', note: 'AWAY FROM THE SCREEN · ON THE WALL', color: '#d8dfc4' },
   diving: { symbol: '≈', kicker: 'CURIOSITY BELOW THE SURFACE', title: 'A wider world.', text: 'Scuba diving is a chance to slow down, observe, and explore. There is always something new to notice when I look a little closer.', note: 'OFFLINE · UNDERWATER · EXPLORING', color: '#c9e4e0' }
 };
 const tabs = [...document.querySelectorAll('[data-interest]')];
 const panel = document.getElementById('interest-panel');
+const skillsList = document.getElementById('interest-skills');
 function selectInterest(tab, focus = false) {
   const item = interests[tab.dataset.interest];
   tabs.forEach(button => {
@@ -15,6 +17,8 @@ function selectInterest(tab, focus = false) {
   });
   panel.setAttribute('aria-labelledby', tab.id);
   panel.style.backgroundColor = item.color;
+  panel.classList.toggle('is-skills', Boolean(item.showSkills));
+  if (skillsList) skillsList.hidden = !item.showSkills;
   panel.querySelector('.interest-symbol').textContent = item.symbol;
   document.getElementById('interest-kicker').textContent = item.kicker;
   document.getElementById('interest-title').textContent = item.title;

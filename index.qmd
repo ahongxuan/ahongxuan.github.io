@@ -64,7 +64,7 @@ format:
           <div class="interest-symbol" aria-hidden="true">∑</div>
           <p class="eyebrow" id="interest-kicker">A FOUNDATION FOR CURIOSITY</p>
           <h3 id="interest-title">Always learning.</h3>
-          <p id="interest-text">I earned my M.S. in Applied Statistics at the University of Michigan and a double major in Mathematics and Computational Modeling & Data Analytics at Virginia Tech.</p>
+          <p id="interest-text">I earned my M.S. in Applied Statistics from the University of Michigan and my Bachelor of Science from Virginia Tech, where I double-majored in Mathematics and Computational Modeling & Data Analytics.</p>
           <dl class="interest-skills" id="interest-skills" hidden>
             <div><dt>Languages</dt><dd>SQL, Python (Pandas, PySpark), Scala, R, SAS (Certified), Jinja</dd></div>
             <div><dt>Data Engineering &amp; ETL</dt><dd>dbt (Macros, dbt_utils), PostgreSQL, Airflow, Spark, Databricks, AWS (S3, Athena, Redshift)</dd></div>
@@ -72,7 +72,7 @@ format:
             <div><dt>Visualization</dt><dd>Tableau, Power BI, Excel (Advanced Macros, VLOOKUP)</dd></div>
             <div><dt>Statistical Analytics</dt><dd>Statistical Modeling, A/B testing, Machine Learning (Tree-based Ensembles, Logistic Regression)</dd></div>
           </dl>
-          <span class="interest-footnote" id="interest-note">UNIVERSITY OF MICHIGAN ’25 · VIRGINIA TECH ’23</span>
+          <span class="interest-footnote" id="interest-note">M.S. · MICHIGAN ’25 / B.S. · VIRGINIA TECH ’23</span>
         </div>
       </div>
     </section>

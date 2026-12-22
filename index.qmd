@@ -33,7 +33,7 @@ format:
         <p class="eyebrow">A LITTLE ABOUT ME</p>
         <p>Data analyst.<br> Pattern finder.<br> <em>Always curious.</em></p>
       </div>
-      <img class="hero-portrait" src="assets/portfolio/hero-collage-olive.png" width="1254" height="1254" alt="Hongxuan with a paper collage of university books and a graduation cap, a laptop with charts, climbing rope and a carabiner, and scuba diving gear.">
+      <img class="hero-portrait" src="assets/portfolio/hero-professional.png" width="1254" height="1254" alt="Professional portrait of Hongxuan in a charcoal blazer and ivory blouse, with a paper collage of university books and a graduation cap, a laptop with charts, climbing rope and a carabiner, and scuba diving gear.">
       <div class="hero-side">
         <span class="location"><span class="dot"></span> NOVI, MICHIGAN</span>
         <p>A head for numbers.<br>A heart for adventure.</p>

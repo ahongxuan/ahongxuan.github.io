@@ -9,7 +9,7 @@ Personal portfolio published at [ahongxuan.github.io](https://ahongxuan.github.i
 - `_templates/portfolio.html`: shared minimal HTML template for the homepage and resume.
 - `assets/portfolio/styles.css`: olive/pink styling and responsive layout.
 - `assets/portfolio/script.js`: keyboard-accessible interest tabs.
-- `assets/portfolio/hero-collage-olive.png`: transparent personal portrait collage.
+- `assets/portfolio/hero-professional.png`: transparent professional portrait with the personal collage.
 - `projects/`: existing project pages and notebooks.
 
 The portrait represents university, a data career, climbing, and scuba diving. It was created from the owner's supplied photograph using the built-in image generator.

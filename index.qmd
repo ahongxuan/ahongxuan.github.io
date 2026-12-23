@@ -34,25 +34,31 @@ format:
         <p>Data analyst.<br> Pattern finder.<br> <em>Always curious.</em></p>
       </div>
       <img class="hero-portrait" src="assets/portfolio/hero-professional.png" width="1254" height="1254" alt="Professional portrait of Hongxuan in a charcoal blazer and ivory blouse, with a paper collage of university books and a graduation cap, a laptop with charts, climbing rope and a carabiner, and scuba diving gear.">
-      <div class="hero-cat" data-cat>
-        <div class="cat-chase">
-          <svg class="cat-scene" viewBox="0 0 300 180" role="img" aria-labelledby="cat-title cat-description" xmlns="http://www.w3.org/2000/svg">
-            <title id="cat-title">My fluffy little companion</title>
-            <desc id="cat-description">A small, realistic long-haired black cat runs from left to right after a rolling pink ball of yarn.</desc>
-            <defs>
-              <image id="cat-run-texture" href="assets/portfolio/fluffy-black-cat-run.png" width="1264" height="1244"/>
-            </defs>
-            <ellipse cx="117" cy="166" rx="104" ry="4" fill="#263020" opacity=".18"/>
-            <ellipse cx="280" cy="170" rx="16" ry="2.5" fill="#263020" opacity=".17"/>
-            <path class="cat-thread" d="M284 162C272 175 260 161 247 169" fill="none" stroke="#dba0ae" stroke-width="1.5" stroke-linecap="round"/>
-            <g class="cat-gait">
-              <svg class="cat-run-frame cat-frame-1" x="0" y="28" width="234" height="152" viewBox="0 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg class="cat-run-frame cat-frame-2" x="0" y="28" width="234" height="152" viewBox="632 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg class="cat-run-frame cat-frame-3" x="0" y="28" width="234" height="152" viewBox="0 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg class="cat-run-frame cat-frame-4" x="0" y="28" width="234" height="152" viewBox="632 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-            </g>
-          </svg>
-          <div class="cat-yarn-hop" aria-hidden="true"><div class="cat-yarn"></div></div>
+      <div class="hero-cat" data-cat data-cat-phase="sitting">
+        <div class="cat-story" data-cat-story>
+          <div class="cat-actor" data-cat-actor data-frame="sit">
+            <svg class="cat-scene" data-cat-visual="" viewBox="0 0 656 600" role="img" aria-labelledby="cat-title cat-description" xmlns="http://www.w3.org/2000/svg">
+              <title id="cat-title">My fluffy little companion</title>
+              <desc id="cat-description">A small long-haired black cat sits and nudges a pink yarn ball, catches up, pushes it faster, then rests beside it and licks its paw.</desc>
+              <defs>
+                <image id="cat-pose-texture" href="assets/portfolio/fluffy-black-cat-story.png" width="1312" height="1199"/>
+                <image id="cat-run-texture" href="assets/portfolio/fluffy-black-cat-run.png" width="1264" height="1244"/>
+              </defs>
+              <ellipse cx="330" cy="568" rx="275" ry="10" fill="#263020" opacity=".17"/>
+              <svg data-cat-frame="sit" width="656" height="600" viewBox="0 0 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
+              <svg data-cat-frame="push" width="656" height="600" viewBox="656 0 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
+              <svg data-cat-frame="lick-1" width="656" height="600" viewBox="0 600 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
+              <svg data-cat-frame="lick-2" width="656" height="600" viewBox="656 600 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
+              <svg data-cat-frame="run-0" y="202" width="656" height="426" viewBox="0 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
+              <svg data-cat-frame="run-1" y="202" width="656" height="426" viewBox="632 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
+              <svg data-cat-frame="run-2" y="202" width="656" height="426" viewBox="0 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
+              <svg data-cat-frame="run-3" y="202" width="656" height="426" viewBox="632 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
+            </svg>
+          </div>
+          <div class="cat-ball" data-cat-ball aria-hidden="true">
+            <svg class="cat-ball-thread" viewBox="0 0 40 12"><path d="M39 4C26 15 20 0 4 9" fill="none" stroke="#dba0ae" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <div class="cat-yarn" data-cat-wool></div>
+          </div>
         </div>
         <button class="cat-motion-toggle" type="button" aria-label="Pause cat animation" data-cat-toggle>
           <svg viewBox="0 0 16 16" aria-hidden="true"><path class="cat-pause-icon" d="M5 4v8M11 4v8"/><path class="cat-play-icon" d="m6 4 6 4-6 4Z"/></svg>

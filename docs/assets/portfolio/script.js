@@ -38,12 +38,3 @@ tabs.forEach((tab, index) => {
   });
 });
 document.getElementById('year').textContent = new Date().getFullYear();
-
-const cat = document.querySelector('[data-cat]');
-const catToggle = document.querySelector('[data-cat-toggle]');
-if (cat && catToggle) {
-  catToggle.addEventListener('click', () => {
-    const paused = cat.classList.toggle('is-paused');
-    catToggle.setAttribute('aria-label', paused ? 'Play cat animation' : 'Pause cat animation');
-  });
-}

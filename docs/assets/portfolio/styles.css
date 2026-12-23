@@ -35,26 +35,22 @@
 .interest-panel.is-skills .interest-symbol{font-size:100px;top:0}
 .interest-panel.is-skills .interest-footnote{margin-top:14px}
 
-/* A small photorealistic cat chases the yarn across a clear strip of the hero. */
-.hero-cat{--chase-width:178px;--chase-duration:8.5s;position:absolute;left:32%;right:5%;bottom:10px;height:110px;z-index:2;isolation:isolate;pointer-events:none}
-.cat-chase{position:absolute;left:0;bottom:8px;width:var(--chase-width);animation:cat-chase-cross var(--chase-duration) linear infinite}
+/* A complete, synchronized story: two pushes, two chases, then paw grooming. */
+.hero-cat{--cat-size:132px;--ball-size:18px;position:absolute;left:32%;right:5%;bottom:10px;height:132px;z-index:2;isolation:isolate;pointer-events:none}
+.cat-story{position:absolute;inset:0}
+.cat-actor{position:absolute;left:0;bottom:4px;width:var(--cat-size);will-change:transform}
 .cat-scene{display:block;width:100%;height:auto;overflow:visible}
-.cat-run-frame{opacity:0;animation:cat-stride .64s step-end infinite}
-.cat-frame-1{animation-delay:0s}.cat-frame-2{animation-delay:-.48s}.cat-frame-3{animation-delay:-.32s}.cat-frame-4{animation-delay:-.16s}
-.cat-yarn{width:100%;aspect-ratio:1;background-image:url(fluffy-black-cat-atlas.png);background-size:278.6667% 278.6667%;background-position:93.0348% 87.4378%;transform-origin:center;animation:cat-yarn-roll .8s linear infinite}
-.cat-yarn-hop{position:absolute;left:88%;top:74.4444%;width:10.6667%;aspect-ratio:1;animation:cat-yarn-hop .64s ease-in-out infinite}
-.cat-thread{transform-box:fill-box;transform-origin:right center;animation:cat-thread-flick .64s ease-in-out infinite}
+[data-cat-frame]{display:none}
+[data-frame="sit"] [data-cat-frame="sit"],[data-frame="push"] [data-cat-frame="push"],[data-frame="lick-1"] [data-cat-frame="lick-1"],[data-frame="lick-2"] [data-cat-frame="lick-2"],[data-frame="run-0"] [data-cat-frame="run-0"],[data-frame="run-1"] [data-cat-frame="run-1"],[data-frame="run-2"] [data-cat-frame="run-2"],[data-frame="run-3"] [data-cat-frame="run-3"]{display:block}
+.cat-ball{position:absolute;left:0;bottom:12px;width:var(--ball-size);height:var(--ball-size);transform:translateX(calc(var(--cat-size)*.98));will-change:transform}
+.cat-ball::before{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:50%;background:#263020;opacity:.16}
+.cat-ball-thread{position:absolute;left:-19px;bottom:0;width:25px;height:8px;overflow:visible}
+.cat-yarn{width:100%;aspect-ratio:1;background-image:url(fluffy-black-cat-atlas.png);background-size:278.6667% 278.6667%;background-position:93.0348% 87.4378%;transform-origin:center;will-change:transform}
 .cat-motion-toggle{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:28px;height:28px;padding:6px;border:0;border-radius:50%;background:transparent;color:var(--cream);cursor:pointer;opacity:.55;pointer-events:auto}
 .cat-motion-toggle::before{content:"";position:absolute;inset:-9px}
 .cat-motion-toggle:hover,.cat-motion-toggle:focus-visible{opacity:1;background:var(--ink)}
 .cat-motion-toggle svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cat-play-icon{display:none}.hero-cat.is-paused .cat-play-icon{display:block}.hero-cat.is-paused .cat-pause-icon{display:none}
-.hero-cat.is-paused *{animation-play-state:paused}
-@keyframes cat-chase-cross{0%{left:0;opacity:0}4%,88%{opacity:1}97%,100%{left:calc(100% - var(--chase-width));opacity:0}}
-@keyframes cat-stride{0%,24.99%{opacity:1}25%,100%{opacity:0}}
-@keyframes cat-yarn-roll{to{transform:rotate(360deg)}}
-@keyframes cat-yarn-hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-@keyframes cat-thread-flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.65)}}
-@media(max-width:950px){.hero-cat{--chase-width:156px;--chase-duration:7s;left:36%}}
-@media(max-width:650px){.hero-cat{--chase-width:130px;--chase-duration:6.5s;left:4%;right:4%;bottom:104px;height:82px}.cat-motion-toggle{width:26px;height:26px;right:1px;bottom:1px}}
-@media(prefers-reduced-motion:reduce){.hero-cat .cat-chase{animation:none;left:calc(100% - var(--chase-width));opacity:1}.hero-cat .cat-run-frame,.hero-cat .cat-yarn,.hero-cat .cat-yarn-hop,.hero-cat .cat-thread{animation:none}.hero-cat .cat-run-frame{opacity:0}.hero-cat .cat-frame-1{opacity:1}.hero-cat .cat-motion-toggle{display:none}}
+@media(max-width:950px){.hero-cat{--cat-size:116px;--ball-size:16px;left:36%;height:120px}}
+@media(max-width:650px){.hero-cat{--cat-size:96px;--ball-size:14px;left:4%;right:4%;bottom:104px;height:94px}.cat-ball{bottom:10px}.cat-ball-thread{left:-14px;width:19px}.cat-motion-toggle{width:26px;height:26px;right:1px;bottom:1px}}
+@media(prefers-reduced-motion:reduce){.hero-cat .cat-motion-toggle{display:none}.cat-actor,.cat-ball,.cat-yarn{will-change:auto}}

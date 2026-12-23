@@ -35,16 +35,16 @@
 .interest-panel.is-skills .interest-symbol{font-size:100px;top:0}
 .interest-panel.is-skills .interest-footnote{margin-top:14px}
 
-/* A paper-cut companion for the homepage portrait. */
+/* A soft, long-haired companion for the homepage portrait. */
 .hero-cat{position:absolute;right:17%;bottom:12px;width:clamp(180px,18vw,245px);z-index:2;isolation:isolate}
-.cat-scene{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 3px 2px rgba(22,29,17,.12))}
+.cat-scene{display:block;width:100%;height:auto;overflow:visible}
 .cat-tail{transform-box:fill-box;transform-origin:87% 85%;animation:cat-tail-swish 6s ease-in-out infinite}
 .cat-head{transform-box:fill-box;transform-origin:50% 90%;animation:cat-watch 6s ease-in-out infinite}
 .cat-eyes{transform-box:fill-box;transform-origin:center;animation:cat-blink 6s linear infinite}
 .cat-reaching-paw{transform-box:view-box;transform-origin:166px 164px;animation:cat-bat 6s ease-in-out infinite}
 .cat-yarn{transform-box:fill-box;transform-origin:center;animation:cat-yarn-roll 6s ease-in-out infinite}
 .cat-thread{transform-box:fill-box;transform-origin:left center;animation:cat-thread-tug 6s ease-in-out infinite}
-.cat-motion-toggle{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:28px;height:28px;padding:6px;border:1px solid rgba(245,243,234,.4);border-radius:50%;background:var(--olive);color:var(--cream);cursor:pointer;opacity:.7}
+.cat-motion-toggle{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:28px;height:28px;padding:6px;border:0;border-radius:50%;background:transparent;color:var(--cream);cursor:pointer;opacity:.55}
 .cat-motion-toggle::before{content:"";position:absolute;inset:-9px}
 .cat-motion-toggle:hover,.cat-motion-toggle:focus-visible{opacity:1;background:var(--ink)}
 .cat-motion-toggle svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}

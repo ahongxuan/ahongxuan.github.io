@@ -41,8 +41,8 @@
 .cat-scene{display:block;width:100%;height:auto;overflow:visible}
 .cat-run-frame{opacity:0;animation:cat-stride .64s step-end infinite}
 .cat-frame-1{animation-delay:0s}.cat-frame-2{animation-delay:-.48s}.cat-frame-3{animation-delay:-.32s}.cat-frame-4{animation-delay:-.16s}
-.cat-yarn{transform-box:view-box;transform-origin:280px 150px;animation:cat-yarn-roll .8s linear infinite}
-.cat-yarn-hop{animation:cat-yarn-hop .64s ease-in-out infinite}
+.cat-yarn{width:100%;aspect-ratio:1;background-image:url(fluffy-black-cat-atlas.png);background-size:278.6667% 278.6667%;background-position:93.0348% 87.4378%;transform-origin:center;animation:cat-yarn-roll .8s linear infinite}
+.cat-yarn-hop{position:absolute;left:88%;top:74.4444%;width:10.6667%;aspect-ratio:1;animation:cat-yarn-hop .64s ease-in-out infinite}
 .cat-thread{transform-box:fill-box;transform-origin:right center;animation:cat-thread-flick .64s ease-in-out infinite}
 .cat-motion-toggle{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:28px;height:28px;padding:6px;border:0;border-radius:50%;background:transparent;color:var(--cream);cursor:pointer;opacity:.55;pointer-events:auto}
 .cat-motion-toggle::before{content:"";position:absolute;inset:-9px}

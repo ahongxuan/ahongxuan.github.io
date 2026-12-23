@@ -37,49 +37,14 @@ format:
       <div class="hero-cat" data-cat>
         <svg class="cat-scene" viewBox="0 0 300 210" role="img" aria-labelledby="cat-title cat-description" xmlns="http://www.w3.org/2000/svg">
           <title id="cat-title">My fluffy little companion</title>
-          <desc id="cat-description">A soft, long-haired black cat gently bats a pink ball of yarn, swishes its fluffy tail, and blinks.</desc>
-          <defs>
-            <radialGradient id="cat-coat" cx="36%" cy="24%" r="80%"><stop stop-color="#454740"/><stop offset=".45" stop-color="#282d27"/><stop offset="1" stop-color="#141a15"/></radialGradient>
-            <radialGradient id="cat-face" cx="46%" cy="26%" r="78%"><stop stop-color="#41443d"/><stop offset=".55" stop-color="#262b25"/><stop offset="1" stop-color="#141a16"/></radialGradient>
-            <linearGradient id="cat-plume" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#464940"/><stop offset=".45" stop-color="#282e26"/><stop offset="1" stop-color="#151b16"/></linearGradient>
-            <radialGradient id="cat-wool" cx="30%" cy="25%" r="80%"><stop stop-color="#f8c3cf"/><stop offset=".6" stop-color="#efa3b6"/><stop offset="1" stop-color="#ce8097"/></radialGradient>
-          </defs>
-          <ellipse cx="149" cy="194" rx="128" ry="5" fill="#263020" opacity=".22"/>
-          <path class="cat-thread" d="M250 183C219 203 201 180 177 188S137 201 123 187" fill="none" stroke="#e7a2b4" stroke-width="2" stroke-linecap="round"/>
-          <g class="cat-tail">
-            <path d="M83 170C48 185 18 173 12 149C7 132 14 109 23 94C29 81 39 80 45 89C53 101 40 117 37 131C34 147 50 155 75 146Z" fill="url(#cat-plume)"/>
-            <path d="M20 111q-9 15-4 28m13-36q-10 19-6 34m9-33q-8 21-4 38m-8 1q2 12 13 19m-4-18q3 11 16 16m-6-12q6 9 20 11" fill="none" stroke="#5b6053" stroke-opacity=".4" stroke-width="1.5" stroke-linecap="round"/>
-          </g>
-          <path d="M42 154C39 125 59 101 87 100C118 97 145 113 161 137C170 150 177 165 172 182C161 188 150 189 140 186Q131 194 121 187Q108 195 98 187Q85 194 76 186Q60 190 56 179Q42 181 45 168Q35 167 42 154" fill="url(#cat-coat)"/>
-          <path d="M58 129q11-17 29-18m-33 29q8-14 20-18m-13 31q4-15 14-23m-4 36q0-13 6-23m6 31q-4-11-2-23m13 27q-5-10-6-19m20 18q-8-9-10-17m23 12q-9-7-13-14" fill="none" stroke="#696e5e" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M138 145C150 142 163 153 173 163L192 172Q202 182 189 186L153 181C143 176 138 162 138 145" fill="#1a211b"/>
-          <path d="M137 122Q127 145 138 163L134 171Q144 174 149 169L155 179Q163 174 166 166L175 172Q180 164 178 153L186 154Q187 138 177 123Z" fill="url(#cat-coat)"/>
-          <path d="m143 139 2 16m5-17 2 23m6-21 2 20m6-22-1 17m8-17-2 15" stroke="#626956" stroke-opacity=".32" stroke-width="1.3" stroke-linecap="round"/>
-          <g class="cat-head">
-            <path d="M133 93Q131 76 133 58Q134 50 141 56L157 73Q175 68 185 74L198 57Q204 50 204 59L200 97Z" fill="#222a22"/>
-            <path d="m140 64 11 16-12 6Z M197 65l-11 16 12 6Z" fill="#92777e" opacity=".7"/>
-            <path d="M133 89C141 78 155 75 170 76C187 76 200 87 202 101Q211 106 210 114L204 114Q212 122 203 128L198 125Q199 137 187 135L181 142 172 136Q160 143 153 137L146 140 142 133Q129 136 131 126L124 127Q120 119 128 113L123 111Q122 103 132 100Z" fill="url(#cat-face)"/>
-            <path d="M141 91q6-7 13-8m22-1q8 1 13 8m-56 19-6 5m10 2-6 7m63-14 7 5m-10 3 6 7m-46 5 2 5m23-6-2 5" fill="none" stroke="#6c7262" stroke-opacity=".35" stroke-width="1.3" stroke-linecap="round"/>
-            <ellipse cx="157" cy="119" rx="11" ry="7" fill="#454a3e" opacity=".6"/><ellipse cx="176" cy="119" rx="11" ry="7" fill="#454a3e" opacity=".6"/>
-            <g class="cat-eyes">
-              <ellipse cx="150" cy="103" rx="9" ry="9.5" fill="#d9c78d"/><ellipse cx="183" cy="103" rx="9" ry="9.5" fill="#d9c78d"/>
-              <ellipse cx="153" cy="104" rx="5" ry="7.5" fill="#172019"/><ellipse cx="186" cy="104" rx="5" ry="7.5" fill="#172019"/>
-              <circle cx="150" cy="100" r="2.4" fill="#fff8dc"/><circle cx="183" cy="100" r="2.4" fill="#fff8dc"/>
-              <circle cx="155" cy="107" r="1" fill="#b9bf9c"/><circle cx="188" cy="107" r="1" fill="#b9bf9c"/>
-            </g>
-            <path d="M162 116Q166 113 171 116L167 120Q165 121 162 116" fill="#bb8d92"/>
-            <path d="M167 120v3m0 0q-4 4-7 0m7 0q4 4 7 0" fill="none" stroke="#a2aa92" stroke-width="1.2" stroke-linecap="round" opacity=".8"/>
-            <path d="m151 118-22-2m21 7-21 5m53-10 22-3m-22 8 22 4" fill="none" stroke="#b7bdab" stroke-width="1" stroke-linecap="round" opacity=".65"/>
-          </g>
-          <g class="cat-reaching-paw">
-            <path d="M159 151Q171 146 181 158L190 167 209 170Q222 172 220 180Q219 188 205 186L181 182Q169 182 164 170Z" fill="url(#cat-coat)"/>
-            <path d="m204 179 1 5m6-5 1 5m-41-25 3 9" fill="none" stroke="#616952" stroke-width="1.3" stroke-linecap="round" opacity=".5"/>
-          </g>
-          <g class="cat-yarn">
-            <circle cx="254" cy="170" r="23" fill="url(#cat-wool)"/>
-            <path d="M238 155q20 0 33 27m-39-15q22-9 43 4m-42 5q15-9 38-1m-27-27q-7 24 13 44m-2-45q-6 24 14 39m-13-38q-25 9-25 23" fill="none" stroke="#bd728a" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
-            <path d="M242 153q7-4 14-3m-18 10q4-3 8-3m-8 19 6-2" fill="none" stroke="#fbdce4" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
-          </g>
+          <desc id="cat-description">A realistic long-haired black cat with a fluffy ruff and plume tail gently plays with a pink ball of yarn.</desc>
+          <defs><image id="cat-texture" href="assets/portfolio/fluffy-black-cat-atlas.png" width="1254" height="1254"/></defs>
+          <ellipse cx="150" cy="194" rx="128" ry="5" fill="#263020" opacity=".2"/>
+          <path class="cat-thread" d="M250 183C219 203 201 180 177 188S137 201 123 187" fill="none" stroke="#dba0ae" stroke-width="1.7" stroke-linecap="round"/>
+          <g class="cat-tail"><svg x="0" y="89" width="87" height="93" viewBox="763 66 491 527" overflow="hidden"><use href="#cat-texture"/></svg></g>
+          <g class="cat-reaching-paw"><svg x="146" y="144" width="90" height="50" viewBox="0 725 720 400" overflow="hidden"><use href="#cat-texture"/></svg></g>
+          <g class="cat-body"><svg x="33" y="51" width="188" height="136" viewBox="0 20 763 552" overflow="hidden"><use href="#cat-texture"/></svg></g>
+          <g class="cat-yarn"><svg x="231" y="147" width="47" height="47" viewBox="748 703 450 450" overflow="hidden"><use href="#cat-texture"/></svg></g>
         </svg>
         <button class="cat-motion-toggle" type="button" aria-label="Pause cat animation" data-cat-toggle>
           <svg viewBox="0 0 16 16" aria-hidden="true"><path class="cat-pause-icon" d="M5 4v8M11 4v8"/><path class="cat-play-icon" d="m6 4 6 4-6 4Z"/></svg>

@@ -34,3 +34,28 @@
 .interest-panel.is-skills .eyebrow{margin-top:16px}
 .interest-panel.is-skills .interest-symbol{font-size:100px;top:0}
 .interest-panel.is-skills .interest-footnote{margin-top:14px}
+
+/* A paper-cut companion for the homepage portrait. */
+.hero-cat{position:absolute;right:17%;bottom:12px;width:clamp(180px,18vw,245px);z-index:2;isolation:isolate}
+.cat-scene{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 3px 2px rgba(22,29,17,.12))}
+.cat-tail{transform-box:fill-box;transform-origin:87% 85%;animation:cat-tail-swish 6s ease-in-out infinite}
+.cat-head{transform-box:fill-box;transform-origin:50% 90%;animation:cat-watch 6s ease-in-out infinite}
+.cat-eyes{transform-box:fill-box;transform-origin:center;animation:cat-blink 6s linear infinite}
+.cat-reaching-paw{transform-box:view-box;transform-origin:166px 164px;animation:cat-bat 6s ease-in-out infinite}
+.cat-yarn{transform-box:fill-box;transform-origin:center;animation:cat-yarn-roll 6s ease-in-out infinite}
+.cat-thread{transform-box:fill-box;transform-origin:left center;animation:cat-thread-tug 6s ease-in-out infinite}
+.cat-motion-toggle{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:28px;height:28px;padding:6px;border:1px solid rgba(245,243,234,.4);border-radius:50%;background:var(--olive);color:var(--cream);cursor:pointer;opacity:.7}
+.cat-motion-toggle::before{content:"";position:absolute;inset:-9px}
+.cat-motion-toggle:hover,.cat-motion-toggle:focus-visible{opacity:1;background:var(--ink)}
+.cat-motion-toggle svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cat-play-icon{display:none}.hero-cat.is-paused .cat-play-icon{display:block}.hero-cat.is-paused .cat-pause-icon{display:none}
+.hero-cat.is-paused *{animation-play-state:paused}
+@keyframes cat-tail-swish{0%,100%{transform:rotate(-5deg)}45%,65%{transform:rotate(6deg)}}
+@keyframes cat-watch{0%,65%,100%{transform:rotate(0)}25%,40%{transform:rotate(4deg)}}
+@keyframes cat-blink{0%,46%,50%,84%,88%,100%{transform:scaleY(1)}48%,86%{transform:scaleY(.08)}}
+@keyframes cat-bat{0%,12%,62%,100%{transform:translate(0,0) rotate(0)}28%,38%{transform:translate(12px,-2px) rotate(-7deg)}48%{transform:translate(3px,-1px) rotate(-2deg)}}
+@keyframes cat-yarn-roll{0%,22%,82%,100%{transform:translateX(0) rotate(0)}40%,48%{transform:translateX(13px) rotate(25deg)}65%{transform:translateX(5px) rotate(10deg)}}
+@keyframes cat-thread-tug{0%,22%,82%,100%{transform:scaleX(1)}40%,48%{transform:scaleX(1.1)}65%{transform:scaleX(1.04)}}
+@media(max-width:950px){.hero-cat{right:18%;width:185px}}
+@media(max-width:650px){.hero-cat{right:2%;bottom:104px;width:146px}.cat-motion-toggle{width:26px;height:26px;right:1px;bottom:1px}}
+@media(prefers-reduced-motion:reduce){.hero-cat .cat-tail,.hero-cat .cat-head,.hero-cat .cat-eyes,.hero-cat .cat-reaching-paw,.hero-cat .cat-yarn,.hero-cat .cat-thread{animation:none}.hero-cat .cat-motion-toggle{display:none}}

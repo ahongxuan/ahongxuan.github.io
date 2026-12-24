@@ -37,22 +37,32 @@ format:
       <div class="hero-cat" data-cat data-cat-phase="sitting">
         <div class="cat-story" data-cat-story>
           <div class="cat-actor" data-cat-actor data-frame="sit">
-            <svg class="cat-scene" data-cat-visual="" viewBox="0 0 656 600" role="img" aria-labelledby="cat-title cat-description" xmlns="http://www.w3.org/2000/svg">
+            <svg class="cat-scene" data-cat-visual="" viewBox="0 0 314 314" role="img" aria-labelledby="cat-title cat-description" xmlns="http://www.w3.org/2000/svg">
               <title id="cat-title">My fluffy little companion</title>
-              <desc id="cat-description">A small long-haired black cat sits and nudges a pink yarn ball, catches up, pushes it faster, then rests beside it and licks its paw.</desc>
+              <desc id="cat-description">A small long-haired black cat sits and nudges a pink yarn ball, rises to chase it, slows and sits again, then turns toward you and licks its paw.</desc>
               <defs>
-                <image id="cat-pose-texture" href="assets/portfolio/fluffy-black-cat-story.png" width="1312" height="1199"/>
-                <image id="cat-run-texture" href="assets/portfolio/fluffy-black-cat-run.png" width="1264" height="1244"/>
+                <image id="cat-continuity-texture" href="assets/portfolio/fluffy-black-cat-continuous.png" width="1254" height="1254"/>
+                <image id="cat-groom-texture" href="assets/portfolio/fluffy-black-cat-story.png" width="1312" height="1199"/>
               </defs>
-              <ellipse cx="330" cy="568" rx="275" ry="10" fill="#263020" opacity=".17"/>
-              <svg data-cat-frame="sit" width="656" height="600" viewBox="0 0 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
-              <svg data-cat-frame="push" width="656" height="600" viewBox="656 0 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
-              <svg data-cat-frame="lick-1" width="656" height="600" viewBox="0 600 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
-              <svg data-cat-frame="lick-2" width="656" height="600" viewBox="656 600 656 600" overflow="hidden"><use href="#cat-pose-texture"/></svg>
-              <svg data-cat-frame="run-0" y="202" width="656" height="426" viewBox="0 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg data-cat-frame="run-1" y="202" width="656" height="426" viewBox="632 150 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg data-cat-frame="run-2" y="202" width="656" height="426" viewBox="0 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
-              <svg data-cat-frame="run-3" y="202" width="656" height="426" viewBox="632 760 632 410" overflow="hidden"><use href="#cat-run-texture"/></svg>
+              <ellipse cx="157" cy="298" rx="125" ry="3.5" fill="#263020" opacity=".17"/>
+              <g data-cat-frame="sit" transform="translate(0 -5)"><svg width="314" height="314" viewBox="0 0 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="paw-lift" transform="translate(0 -5)"><svg width="314" height="314" viewBox="313.5 0 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="push" transform="translate(0 -5)"><svg width="314" height="314" viewBox="627 0 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="lean" transform="translate(0 -4)"><svg width="314" height="314" viewBox="940.5 0 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="rise" transform="translate(0 2)"><svg width="314" height="314" viewBox="0 313.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="stand" transform="translate(0 7)"><svg width="314" height="314" viewBox="313.5 313.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="step" transform="translate(0 9)"><svg width="314" height="314" viewBox="627 313.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="run-0" transform="translate(0 11)"><svg width="314" height="314" viewBox="940.5 313.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="run-1" transform="translate(0 9)"><svg width="314" height="314" viewBox="0 627 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="run-2" transform="translate(0 18)"><svg width="314" height="314" viewBox="313.5 627 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="run-3" transform="translate(0 16)"><svg width="314" height="314" viewBox="627 627 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="brake" transform="translate(0 13)"><svg width="314" height="314" viewBox="940.5 627 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="stand-stop" transform="translate(0 12)"><svg width="314" height="314" viewBox="0 940.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="lower" transform="translate(0 9)"><svg width="314" height="314" viewBox="313.5 940.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="lick-1" transform="translate(0 7)"><svg width="314" height="314" viewBox="627 940.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="lick-2" transform="translate(0 7)"><svg width="314" height="314" viewBox="940.5 940.5 313.5 313.5" overflow="hidden"><use href="#cat-continuity-texture"/></svg></g>
+              <g data-cat-frame="groom-front-1" transform="translate(20 89.97) scale(.365)"><svg width="656" height="600" viewBox="0 600 656 600" overflow="hidden"><use href="#cat-groom-texture"/></svg></g>
+              <g data-cat-frame="groom-front-2" transform="translate(20 89.97) scale(.365)"><svg width="656" height="600" viewBox="656 600 656 600" overflow="hidden"><use href="#cat-groom-texture"/></svg></g>
             </svg>
           </div>
           <div class="cat-ball" data-cat-ball aria-hidden="true">

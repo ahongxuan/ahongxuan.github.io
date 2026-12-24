@@ -1,74 +1,55 @@
-export const CAT_STORY_DURATION = 24000;
+export const CAT_STORY_DURATION = 22000;
 
 const clamp = value => Math.max(0, Math.min(1, value));
 const progress = (time, start, end) => clamp((time - start) / (end - start));
 const easeOut = value => 1 - (1 - value) ** 3;
 const easeInOut = value => value * value * (3 - 2 * value);
 
-// End time, scene, pose. Standing and braking keep the body connected to
-// the running cycle instead of cutting directly between sitting and running.
-const poses = [
-  [1.7, 'sitting', 'sit'],
-  [2, 'first-push', 'paw-lift'],
-  [2.55, 'first-push', 'push'],
-  [2.8, 'first-push', 'paw-lift'],
-  [3.1, 'first-rise', 'lean'],
-  [3.4, 'first-rise', 'rise'],
-  [3.6, 'first-rise', 'stand'],
-  [3.85, 'first-chase', 'step'],
-  [5.55, 'first-chase', 'run'],
-  [5.8, 'first-brake', 'brake'],
-  [6, 'first-brake', 'stand-stop'],
-  [6.2, 'first-brake', 'rise'],
-  [6.4, 'first-brake', 'lower'],
-  [7.4, 'first-stop', 'sit'],
-  [7.7, 'second-push', 'paw-lift'],
-  [8.25, 'second-push', 'push'],
-  [8.5, 'second-push', 'paw-lift'],
-  [8.8, 'second-rise', 'lean'],
-  [9.1, 'second-rise', 'rise'],
-  [9.3, 'second-rise', 'stand'],
-  [9.55, 'second-chase', 'step'],
-  [12.25, 'second-chase', 'run'],
-  [12.5, 'second-brake', 'brake'],
-  [12.7, 'second-brake', 'stand-stop'],
-  [12.9, 'second-brake', 'rise'],
-  [13.1, 'second-brake', 'lower'],
-  [13.8, 'settling', 'sit'],
-  [14.08, 'grooming', 'lick-2'],
-  [24, 'grooming', 'groom-front']
-];
-
+// Cat and yarn use independent tracks: the paw pushes first, the ball rolls,
+// and only then does the cat give chase. Distances adapt to the available space.
 export function sampleCatStory(elapsed, { width, catWidth, ballWidth }) {
   const time = ((elapsed % CAT_STORY_DURATION) + CAT_STORY_DURATION) % CAT_STORY_DURATION / 1000;
   const firstBall = catWidth * .94;
   const lastBall = Math.max(firstBall, width - ballWidth - 32);
   const distance = lastBall - firstBall;
   const firstDistance = distance * .3;
-  const firstRoll = progress(time, 2.35, 4.3);
-  const secondRoll = progress(time, 8.05, 9.65);
-  const firstRun = progress(time, 3.55, 5.95);
-  const secondRun = progress(time, 9.25, 12.65);
+  const firstRoll = progress(time, 2.6, 4.4);
+  const secondRoll = progress(time, 7.85, 9.5);
+  const firstRun = progress(time, 3.3, 5.4);
+  const secondRun = progress(time, 8.45, 11.85);
   const ballX = firstBall + firstDistance * easeOut(firstRoll)
     + (distance - firstDistance) * easeOut(secondRoll);
   let catX = firstDistance * easeInOut(firstRun)
     + (distance - firstDistance) * easeInOut(secondRun);
-  let sceneStart = 0;
   let frame = 'sit';
   let phase = 'sitting';
-  for (const [end, scene, pose] of poses) {
-    if (time < end) { frame = pose; phase = scene; break; }
-    sceneStart = end;
+  let catLift = Math.sin(time * 2) * .35;
+
+  if (time >= 2 && time < 2.9) {
+    frame = 'push'; phase = 'first-push';
+    catX += Math.sin(progress(time, 2, 2.9) * Math.PI) * catWidth * .014;
+  } else if (time >= 2.9 && time < 3.3) {
+    phase = 'watching-first-roll';
+  } else if (time >= 3.3 && time < 5.4) {
+    frame = `run-${Math.floor((time - 3.3) / .15) % 4}`;
+    phase = 'first-chase'; catLift = 0;
+  } else if (time >= 5.4 && time < 7.2) {
+    phase = 'first-stop';
+  } else if (time >= 7.2 && time < 8.1) {
+    frame = 'push'; phase = 'second-push';
+    catX += Math.sin(progress(time, 7.2, 8.1) * Math.PI) * catWidth * .018;
+  } else if (time >= 8.1 && time < 8.45) {
+    phase = 'watching-fast-roll';
+  } else if (time >= 8.45 && time < 11.85) {
+    frame = `run-${Math.floor((time - 8.45) / .1) % 4}`;
+    phase = 'second-chase'; catLift = 0;
+  } else if (time >= 11.85 && time < 13) {
+    phase = 'settling';
+  } else if (time >= 13) {
+    frame = time < 20.4 && Math.floor((time - 13) / .32) % 2 === 0 ? 'lick-1' : 'lick-2';
+    phase = time < 21.4 ? 'grooming' : 'resetting';
+    catLift = Math.sin(time * 5) * .25;
   }
-  if (frame === 'run') {
-    const cadence = phase === 'first-chase' ? .14 : .11;
-    frame = `run-${Math.floor((time - sceneStart) / cadence) % 4}`;
-  } else if (frame === 'groom-front') {
-    frame = time < 22.4 && Math.floor((time - 14.08) / .34) % 2 === 0 ? 'groom-front-1' : 'groom-front-2';
-  }
-  if (time >= 23.4) phase = 'resetting';
-  if (time >= 2 && time < 2.55) catX += Math.sin(progress(time, 2, 2.55) * Math.PI) * catWidth * .007;
-  if (time >= 7.7 && time < 8.25) catX += Math.sin(progress(time, 7.7, 8.25) * Math.PI) * catWidth * .009;
 
   const firstMoving = firstRoll > 0 && firstRoll < 1;
   const secondMoving = secondRoll > 0 && secondRoll < 1;
@@ -77,9 +58,9 @@ export function sampleCatStory(elapsed, { width, catWidth, ballWidth }) {
     ? -Math.abs(Math.sin(roll * Math.PI * 4)) * (secondMoving ? 2.2 : 1.1) * (1 - roll)
     : 0;
   const rotation = (ballX - firstBall) / (Math.PI * ballWidth) * 360
-    + (time < 1.7 ? Math.sin(time * Math.PI * 2) * 3 : 0);
-  const opacity = Math.min(progress(time, 0, .4), 1 - progress(time, 23.4, 24));
-  const catLift = frame.startsWith('run-') ? 0 : Math.sin(time * 2) * .2;
+    + (time < 2 ? Math.sin(time * Math.PI * 2) * 4 : 0);
+  const opacity = Math.min(progress(time, 0, .4), 1 - progress(time, 21.4, 22));
+
   return { phase, frame, catX, ballX, catLift, ballHop, rotation, opacity };
 }
 

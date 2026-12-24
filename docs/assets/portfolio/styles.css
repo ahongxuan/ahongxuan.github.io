@@ -36,14 +36,14 @@
 .interest-panel.is-skills .interest-footnote{margin-top:14px}
 
 /* A complete, synchronized story: two pushes, two chases, then paw grooming. */
-.hero-cat{--cat-size:132px;--ball-size:18px;position:absolute;left:32%;right:5%;bottom:10px;height:132px;z-index:2;isolation:isolate;pointer-events:none}
+.hero-cat{--cat-size:132px;--ball-size:18px;--cat-offset:0px;position:absolute;left:22%;right:5%;bottom:10px;height:132px;z-index:2;isolation:isolate;pointer-events:none}
 .cat-story{position:absolute;inset:0}
-.cat-actor{position:absolute;left:0;bottom:4px;width:var(--cat-size);will-change:transform}
+.cat-actor{position:absolute;left:var(--cat-offset);bottom:4px;width:var(--cat-size);will-change:transform}
 .cat-scene{display:block;width:100%;height:auto;overflow:visible;isolation:isolate}
 /* Additive blending keeps shared fur opaque while adjacent poses overlap. */
 [data-cat-frame]{opacity:0;mix-blend-mode:plus-lighter}
 [data-frame="sit"] [data-cat-frame="sit"]{opacity:1}
-.cat-ball{position:absolute;left:0;bottom:12px;width:var(--ball-size);height:var(--ball-size);transform:translateX(calc(var(--cat-size)*.94));will-change:transform}
+.cat-ball{position:absolute;left:var(--cat-offset);bottom:12px;width:var(--ball-size);height:var(--ball-size);transform:translateX(calc(var(--cat-size)*.94));will-change:transform}
 .cat-ball::before{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:50%;background:#263020;opacity:.16}
 .cat-ball-thread{position:absolute;left:-19px;bottom:0;width:25px;height:8px;overflow:visible}
 .cat-yarn{width:100%;aspect-ratio:1;background-image:url(fluffy-black-cat-atlas.png);background-size:278.6667% 278.6667%;background-position:93.0348% 87.4378%;transform-origin:center;will-change:transform}
@@ -52,6 +52,6 @@
 .cat-motion-toggle:hover,.cat-motion-toggle:focus-visible{opacity:1;background:var(--ink)}
 .cat-motion-toggle svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cat-play-icon{display:none}.hero-cat.is-paused .cat-play-icon{display:block}.hero-cat.is-paused .cat-pause-icon{display:none}
-@media(max-width:950px){.hero-cat{--cat-size:116px;--ball-size:16px;left:36%;height:120px}}
-@media(max-width:650px){.hero-cat{--cat-size:96px;--ball-size:14px;left:4%;right:4%;bottom:104px;height:94px}.cat-ball{bottom:10px}.cat-ball-thread{left:-14px;width:19px}.cat-motion-toggle{width:26px;height:26px;right:1px;bottom:1px}}
+@media(max-width:950px){.hero-cat{--cat-size:116px;--ball-size:16px;left:22%;height:120px}}
+@media(max-width:650px){.hero-cat{--cat-size:88px;--ball-size:14px;--cat-offset:-20px;left:0;right:4%;bottom:104px;height:94px}.cat-ball{bottom:10px}.cat-ball-thread{left:-14px;width:19px}.cat-motion-toggle{width:26px;height:26px;right:1px;bottom:1px}}
 @media(prefers-reduced-motion:reduce){.hero-cat .cat-motion-toggle{display:none}.cat-actor,.cat-ball,.cat-yarn{will-change:auto}}

@@ -43,6 +43,13 @@ page-layout: full
 
   </a>
 </div>
+<!-- EV Charging Analytics -->
+<div class="card">
+  <a href="https://github.com/ahongxuan/EV-charging-analytics" target="_blank" rel="noopener" style="text-decoration: none; color: inherit;">
+    <img src="../assets/portfolio/ev-charging-dashboard.png" alt="JPL charging analytics dashboard showing SQL-based retention and session identification metrics" style="width:100%; border-radius: 10px;">
+    <h3 style="margin-top: 0.5rem; font-size: 1.3rem; color: #1a1a1a; font-weight: 600;">EV Charging Analytics</h3>
+  </a>
+</div>
 <!-- Add more projects as needed -->
 
 </div>

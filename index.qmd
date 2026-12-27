@@ -91,6 +91,9 @@ format:
           <button id="tab-diving" class="interest-tab" role="tab" aria-selected="false" aria-controls="interest-panel" tabindex="-1" data-interest="diving"><span>05</span>Scuba diving<span aria-hidden="true">↗</span></button>
         </div>
         <div class="interest-panel" id="interest-panel" role="tabpanel" aria-labelledby="tab-university" tabindex="0">
+          <div class="interest-photo-frame" id="interest-photo-frame" hidden>
+            <img id="interest-photo" width="1200" height="900" alt="" decoding="async">
+          </div>
           <div class="interest-symbol" aria-hidden="true">∑</div>
           <p class="eyebrow" id="interest-kicker">A FOUNDATION FOR CURIOSITY</p>
           <h3 id="interest-title">Always learning.</h3>
@@ -122,6 +125,20 @@ format:
           <div class="project-meta"><span>CUSTOMER ANALYTICS</span><span>02</span></div>
           <h3>Customer Segmentation</h3><p>Exploring e-commerce behavior to understand customer groups and the patterns that connect them.</p>
           <div class="tags"><span>Python</span><span>Statistics</span><span>Clustering</span></div>
+        </a>
+        <a class="project project-ev" href="https://github.com/ahongxuan/EV-charging-analytics" target="_blank" rel="noopener">
+          <div class="project-visual" aria-hidden="true">
+            <span class="ev-kicker">JPL / ACN-DATA</span>
+            <span class="ev-value">54.73%</span>
+            <span class="ev-metric-label">WEEK 1 RETENTION</span>
+            <div class="ev-cohorts"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="ev-sample">25,975 sessions<br>458 identified users</span>
+            <span class="ev-caption">From sessions<br>to decisions.</span>
+            <span class="project-open">↗</span>
+          </div>
+          <div class="project-meta"><span>PRODUCT ANALYTICS</span><span>03</span></div>
+          <h3>EV Charging Analytics</h3><p>Analyzing charging behavior with cohort retention, data quality checks, and A/B testing to assess experiment feasibility.</p>
+          <div class="tags"><span>SQL</span><span>Python</span><span>A/B testing</span></div>
         </a>
       </div>
     </section>

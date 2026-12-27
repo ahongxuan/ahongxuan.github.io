@@ -2,12 +2,14 @@ const interests = {
   university: { symbol: '∑', kicker: 'A FOUNDATION FOR CURIOSITY', title: 'Always learning.', text: 'I earned my M.S. in Applied Statistics from the University of Michigan – Ann Arbor and my Bachelor of Science from Virginia Tech, where I double-majored in Mathematics and Computational Modeling & Data Analytics.', note: 'M.S. · University of Michigan – Ann Arbor ’25 / B.S. · Virginia Tech ’23', color: '#e9e7db' },
   career: { symbol: '{ }', kicker: 'FROM COMPLEXITY TO CLARITY', title: 'A head for data.', text: 'I use data to understand problems, find root causes, and build reliable foundations for better decisions. As a Validation Data Analyst at A123 Systems, I develop SQL-based ETL pipelines, reconcile high-frequency sensor data, and investigate quality issues before downstream analysis. Previously, as a Data Scientist Intern at Penske Truck Leasing, I worked on customer churn prediction and segmentation to support customer retention.', note: 'VALIDATION DATA ANALYST · A123 SYSTEMS / DATA SCIENTIST INTERN · PENSKE', color: '#efd3d9' },
   skills: { symbol: '✳', kicker: 'TOOLS I WORK WITH', title: 'Skills & tools.', text: 'My toolkit for analyzing data, building reliable pipelines, and turning findings into decisions.', note: 'LANGUAGES · ENGINEERING · VISUALIZATION · STATISTICS', color: '#e4e2ce', showSkills: true },
-  climbing: { symbol: '↗', kicker: 'A DIFFERENT KIND OF PROBLEM SOLVING', title: 'One move at a time.', text: 'Climbing is another way I enjoy exploring a problem: looking closely, trying a different approach, and finding a route forward.', note: 'AWAY FROM THE SCREEN · ON THE WALL', color: '#d8dfc4' },
-  diving: { symbol: '≈', kicker: 'CURIOSITY BELOW THE SURFACE', title: 'A wider world.', text: 'Scuba diving is a chance to slow down, observe, and explore. There is always something new to notice when I look a little closer.', note: 'OFFLINE · UNDERWATER · EXPLORING', color: '#c9e4e0' }
+  climbing: { symbol: '↗', kicker: 'PERSISTENCE ON THE WALL', title: 'Try. Learn. Climb.', text: 'Climbing reminds me that failure is part of learning. I’m drawn to challenging routes, where I can refine my technique and try different approach until I find a way through. Each attempt is a chance to improve.', note: 'CHALLENGE · TECHNIQUE · PROGRESS', image: 'assets/portfolio/climbing.jpg', imageAlt: 'Climbing an indoor route with colorful holds and a rope.', imagePosition: 'center 43%', color: '#d8dfc4' },
+  diving: { symbol: '≈', kicker: 'CURIOSITY WITH RESPONSIBILITY', title: 'Explore together.', text: 'Scuba diving is a chance to slow down, observe, and explore. It also means working closely with my buddy: building trust, communicating clearly, and checking each other’s equipment before a dive. Underwater, we look out for one another and share responsibility for each other’s safety.', note: 'OBSERVATION · TRUST · SHARED SAFETY', image: 'assets/portfolio/scuba-diving.png', imageAlt: 'Scuba divers exploring underwater together above a rocky seabed.', imagePosition: 'center center', color: '#c9e4e0' }
 };
 const tabs = [...document.querySelectorAll('[data-interest]')];
 const panel = document.getElementById('interest-panel');
 const skillsList = document.getElementById('interest-skills');
+const photoFrame = document.getElementById('interest-photo-frame');
+const interestPhoto = document.getElementById('interest-photo');
 function selectInterest(tab, focus = false) {
   const item = interests[tab.dataset.interest];
   tabs.forEach(button => {
@@ -19,6 +21,18 @@ function selectInterest(tab, focus = false) {
   panel.style.backgroundColor = item.color;
   panel.classList.toggle('is-skills', Boolean(item.showSkills));
   if (skillsList) skillsList.hidden = !item.showSkills;
+  panel.classList.toggle('has-photo', Boolean(item.image));
+  if (photoFrame && interestPhoto) {
+    photoFrame.hidden = !item.image;
+    if (item.image) {
+      interestPhoto.src = item.image;
+      interestPhoto.alt = item.imageAlt;
+      interestPhoto.style.objectPosition = item.imagePosition || 'center';
+    } else {
+      interestPhoto.removeAttribute('src');
+      interestPhoto.alt = '';
+    }
+  }
   panel.querySelector('.interest-symbol').textContent = item.symbol;
   document.getElementById('interest-kicker').textContent = item.kicker;
   document.getElementById('interest-title').textContent = item.title;
